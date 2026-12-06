@@ -1,0 +1,29 @@
+DASE7507 Report 2 要求与检查事项
+下载日期：2026年11月30日（香港时间）
+课程：https://moodle.hku.hk/course/view.php?id=140183
+作业：https://moodle.hku.hk/mod/assign/view.php?id=4369192
+模板：https://moodle.hku.hk/mod/resource/view.php?id=4369189
+开放：2026年11月25日 00:00
+截止：2026年11月30日 23:59
+
+Report_2_template.docx 为 Moodle 原始模板，未修改。
+第一部分：Professor Ma 课堂学习收获，可讨论知识、概念、方法、例子或观点，并解释课程如何促进学习。
+第二部分：高亮是否做过自愿展示；做过则填题目，未做则填 None；未展示者须选择一场或多场同学展示，反思学习收获。
+填写姓名、学号、班级、日期，并高亮专业。
+Lecture 1 第59–60页：概念理解40%，个人反思与批判思考40%，组织与写作20%；不要直接复制讲义，要联系感知、学习、机器人与医疗应用。
+模板及作业页面未列出字数或页数限制。
+
+用户已确认：未做自愿展示，专业 RIS。后续提供了同学 Ji Hongze 的 EgoHumanoid-V2 演示文稿。
+新版第二部分保留 No / None，已基于该展示补充具体反思，包括参考轨迹与执行误差、任务评分定义、迁移范围、数据成本及接触可靠性。未添加现场问答或教师反馈等无法证实的经历。
+姓名 LI Yuntong、学号 3036747317 沿用 Report 1。
+检查的模板正文、表格和包内文本及作业页面中，未发现专门面向 AI 的指令或要求说明辅助情况的条款。讲义中的 AI、VLA、foundation model 等属于课程内容。
+报告未加入 AI 辅助声明。
+未上传、未提交、未发送评论。
+
+文件位置：
+DASE7507 Report2 Revised.docx：当前更新稿，第二部分已补充。
+DASE7507 Report2.docx：保留的旧检查稿。
+Reference Materials：用户提供的同学 PPT 原件副本。
+Requirements：原始模板、课程评分要求摘页、作业页面文字快照。
+../Lecture Notes：补充下载 Lecture-8.pdf、Lecture-10.pdf、Lecture-11.pdf、Lecture-12.pdf。
+.work：内容来源、生成脚本、结构检查和排版预览（不需要提交）。
